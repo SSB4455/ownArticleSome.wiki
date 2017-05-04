@@ -4,7 +4,7 @@
  [**Yeelink**](http://www.yeelink.net/)
 -------------
 是一个物联网云服务平台
-现在可以免费的接入设备 增加传感器之类的
+现在可以免费的接入设备 增加传感器就可以查看设备的情况
 
 ![yeelinkuserguide](http://ww2.sinaimg.cn/large/4ff76fc7jw1f1blk3mhzpj20pj05mjs7.jpg)
 
@@ -33,8 +33,8 @@
 
 >python /home/pi/statusToYeelink.py &
 
-**WARNING（注意）**
-如果你的命令需要长时间运行（例如死循环）或者运行后不能退出，那么你必须确保在命令的最后添加“&”符号让命令运行在其它进程
+
+加上&会让程序在后台运行
 
 
 
@@ -53,5 +53,6 @@
   [1]: http://wowubuntu.com/markdown/#philosophy
   [2]: http://www.cnblogs.com/xiaowuyi/p/4020499.html
   [3]: https://segmentfault.com/a/1190000000714185#articleHeader2
+  [5]: http://blog.csdn.net/l494276898/article/details/55774669
   [4]: http://www.bkjia.com/xtzh/887517.html
   
