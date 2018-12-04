@@ -17,6 +17,7 @@ https://releases.leanapp.cn/#/leancloud/unity-sdk/releases
 在场景里创建一个IntputField一个Button
 
 新建一个提交成绩的方法 绑在Button上
+`
 public void SubmitScore()
 {
 	AVObject gameScore = new AVObject("GameScore");
@@ -25,6 +26,7 @@ public void SubmitScore()
 	intputField.text = int.Parse(intputField.text) + 1 + "";
 	Task saveTask = gameScore.SaveAsync();
 }
+`
 LeanCloud会自动创建对应的数据表"GameScore" 表里面会按照我添加的属性来添加 比如现在就有"playerName"和"score"
 LeanCloud官方文档里面写了 除了用户添加的字段之外
 • createdAt 和 updatedAt 分别代表每个对象在 LeanCloud 中创建和最后修改的时间，它们会被自动添加并赋值。
