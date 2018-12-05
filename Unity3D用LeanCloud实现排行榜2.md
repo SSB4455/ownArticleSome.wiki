@@ -92,7 +92,7 @@
 就算是没有人恶意去篡改云端的数据 也有可能因为你开发时候的小失误导致玩家数据的丢失 而且因为现在数据是完全的可读可写丢失的很可能就是所有玩家的数据
 
 不过也不用担心 **LeanCloud**为我们提供了一个很棒的工具 通过访问控制列表（Access Control List）简称为「ACL 机制」  
-下一篇我来介绍一下**LeanCloud**的用户系统以及使用**ACL**来有效保护云端的数据
+[下一篇](https://github.com/SSB4455/ownArticleSome/wiki/Unity3D%E7%94%A8LeanCloud%E5%AE%9E%E7%8E%B0%E6%8E%92%E8%A1%8C%E6%A6%9C3)我来介绍一下**LeanCloud**的用户系统以及使用**ACL**来有效保护云端的数据
 
 
 
