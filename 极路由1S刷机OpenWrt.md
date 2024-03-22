@@ -46,6 +46,7 @@ wget http://rssn.cn/roms/uboot/HC5661-uboot.bin
 
 mtd -r write HC5661-uboot.bin u-boot
 ’
+
 ’
 cd /tmp
 
@@ -62,6 +63,7 @@ wget http://rssn.cn/roms/uboot/HC5761-uboot.bin
 
 mtd -r write HC5761-uboot.bin u-boot
 `
+
 极3
 
 `
