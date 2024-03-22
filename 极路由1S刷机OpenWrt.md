@@ -31,31 +31,43 @@ mtd -r write HC5661-uboot.bin u-boot
 极1
 `
 cd /tmp
+
 wget http://rssn.cn/roms/uboot/HC6361-uboot.bin
+
 mtd -r write HC6361-uboot.bin u-boot
 `
+
 极1S 看具体型号
+
 `
 cd /tmp
+
 wget http://rssn.cn/roms/uboot/HC5661-uboot.bin
+
 mtd -r write HC5661-uboot.bin u-boot
 ’
 ’
 cd /tmp
+
 wget http://rssn.cn/roms/uboot/HC5661A-uboot.bin
+
 mtd -r write HC5661A-uboot.bin u-boot
 ‘
 极2
 
 `
 cd /tmp
+
 wget http://rssn.cn/roms/uboot/HC5761-uboot.bin
+
 mtd -r write HC5761-uboot.bin u-boot
 `
 极3
 
 `
 cd /tmp
+
 wget http://rssn.cn/roms/uboot/HC5861-uboot.bin
+
 mtd -r write HC5861-uboot.bin u-boot
 `
