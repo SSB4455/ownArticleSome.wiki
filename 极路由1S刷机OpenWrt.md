@@ -16,44 +16,44 @@
 [https://breed.hackpascal.net/](https://breed.hackpascal.net/)
 查看设备型号 我的极路由1S [breed-mt7628-hiwifi-hc5661a.bin](https://breed.hackpascal.net/breed-mt7628-hiwifi-hc5661a.bin)
 把下载到的文件用scp等命令传到路由器的/tmp目录
+
+`
 scp 你的目录/breed-mt7628-hiwifi-hc5661a.bin root@192.168.199.1:/tmp/
+`
+
 然后执行
 
-`mtd -r write breed-mt7628-hiwifi-hc5661a.bin u-boot`
-
+`
+mtd -r write breed-mt7628-hiwifi-hc5661a.bin u-boot
+`
 
 scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml /Users/ssb4455/Downloads/breed-mt7628-hiwifi-hc5661a.bin root@192.168.199.1:/tmp/
-`
+
 mtd -r write HC5661-uboot.bin u-boot
-`
+
 
 也可以直接下载到路由器里
+
 极1
-`
-cd /tmp
 
-wget http://rssn.cn/roms/uboot/HC6361-uboot.bin
+    cd /tmp
+    wget http://rssn.cn/roms/uboot/HC6361-uboot.bin
+    mtd -r write HC6361-uboot.bin u-boot
 
-mtd -r write HC6361-uboot.bin u-boot
-`
 
 极1S 看具体型号
 
-`
-cd /tmp
 
-wget http://rssn.cn/roms/uboot/HC5661-uboot.bin
+    cd /tmp
+    wget http://rssn.cn/roms/uboot/HC5661-uboot.bin
+    mtd -r write HC5661-uboot.bin u-boot`
+ 
+ 
+    cd /tmp
+    wget http://rssn.cn/roms/uboot/HC5661A-uboot.bin
+    mtd -r write HC5661A-uboot.bin u-boot
 
-mtd -r write HC5661-uboot.bin u-boot
-’
 
-’
-cd /tmp
-
-wget http://rssn.cn/roms/uboot/HC5661A-uboot.bin
-
-mtd -r write HC5661A-uboot.bin u-boot
-‘
 极2
 
 `
