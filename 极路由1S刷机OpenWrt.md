@@ -92,3 +92,5 @@ mtd -r write HC5861-uboot.bin u-boot
     rm -f ~/.ssh/known_hosts
 
 删掉记录公钥文件，或者如果你可以判断出known_hosts中原ssh服务器的公钥，删去那部分就可以了
+
+# 安装OpenWrt
