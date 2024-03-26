@@ -13,20 +13,15 @@
 注意这里只是开启了临时ssh关闭连接后需要重复上面的操作才能再次连接
 
 # 刷u-boot
-[https://breed.hackpascal.net/](https://breed.hackpascal.net/)
-查看设备型号 我的极路由1S [breed-mt7628-hiwifi-hc5661a.bin](https://breed.hackpascal.net/breed-mt7628-hiwifi-hc5661a.bin)
-把下载到的文件用scp等命令传到路由器的/tmp目录
+
+查看自己的设备型号 到[https://breed.hackpascal.net/](https://breed.hackpascal.net/)去下载对应的固件 
+把下载到的文件用弄到路由器的/tmp目录
 
     scp 你的目录/breed-mt7628-hiwifi-hc5661a.bin root@192.168.199.1:/tmp/
 
 然后执行
 
     mtd -r write breed-mt7628-hiwifi-hc5661a.bin u-boot
-
-
-
-scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml /Users/ssb4455/Downloads/breed-mt7628-hiwifi-hc5661a.bin root@192.168.199.1:/tmp/
-
 
 
 也可以直接下载到路由器里
@@ -60,17 +55,18 @@ scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml /User
 
 极3
 
-`
-cd /tmp
-
-wget http://rssn.cn/roms/uboot/HC5861-uboot.bin
-
-mtd -r write HC5861-uboot.bin u-boot
-`
-
+    cd /tmp
+    wget http://rssn.cn/roms/uboot/HC5861-uboot.bin
+    mtd -r write HC5861-uboot.bin u-boot
 
 
 ***
+macOS可能需要指定 rsh 协议
+
+scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml /Users/ssb4455/Downloads/breed-mt7628-hiwifi-hc5661a.bin root@192.168.199.1:/tmp/
+
+
+
 中间可能涉及到重置之后再次连接SSH报错
 
     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
