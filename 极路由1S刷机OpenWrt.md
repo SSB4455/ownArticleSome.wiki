@@ -110,7 +110,16 @@ scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml 你�
 
 **OpenWrt默认不开启Wi-Fi所以需要用网线连接**
 
-# 刷OpenWrt固件
+也可以用指令刷
+
+    cd /tmp 
+    #下载bin包#
+    wget http://downloads.openwrt.org/releases/18.06.9/targets/ramips/mt76x8/openwrt-18.06.9-ramips-mt76x8-hc5661a-squashfs-sysupgrade.bin
+    #刷入OpenWrt#
+    sysupgrade -F -n openwrt-18.06.9-ramips-mt76x8-hc5661a-squashfs-sysupgrade.bin
+
+
+# 安装魔法🪄插件
 
 
 
