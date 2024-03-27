@@ -12,9 +12,15 @@
 --
 注意这里只是开启了临时ssh关闭连接后需要重复上面的操作才能再次连接
 
+
+也可以使用一下命令永久开启
+
+    /etc/init.d/dropbear enable && /etc/init.d/dropbear start
+
 # 刷u-boot
 
-查看自己的设备型号 到[https://breed.hackpascal.net/](https://breed.hackpascal.net/)去下载对应的固件 
+下载对应的固件: [https://breed.hackpascal.net/](https://breed.hackpascal.net/)
+
 把下载到的文件用弄到路由器的/tmp目录
 
     scp 你的目录/breed-mt7628-hiwifi-hc5661a.bin root@192.168.199.1:/tmp/
@@ -63,7 +69,7 @@
 ***
 macOS可能需要指定 rsh 协议
 
-scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml /Users/ssb4455/Downloads/breed-mt7628-hiwifi-hc5661a.bin root@192.168.199.1:/tmp/
+scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml 你的目录/breed-mt7628-hiwifi-hc5661a.bin root@192.168.199.1:/tmp/
 
 
 
@@ -89,4 +95,24 @@ scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml /User
 
 删掉记录公钥文件，或者如果你可以判断出known_hosts中原ssh服务器的公钥，删去那部分就可以了
 
-# 安装OpenWrt
+# 刷OpenWrt固件
+
+下载对应的固件: [http://downloads.openwrt.org/releases/](http://downloads.openwrt.org/releases/)
+
+**拔掉路由器电源，按住reset键不要松开并插上电源，等3秒左右3个灯快闪几下松开按键，等待进入uboot模式。**
+
+然后使用浏览器访问[http://192.168.1.1/](http://192.168.1.1/)进入刷机页面
+![恢复地址](https://upload-images.jianshu.io/upload_images/7302856-aed6656fef874a08.png?imageMogr2/auto-orient/strip|imageView2/2/w/1126/format/webp)
+
+点击固件，选择下载的OpenWrt固件，刷完重启
+
+![](https://upload-images.jianshu.io/upload_images/1112615-8b231ef76741f840.png?imageMogr2/auto-orient/strip|imageView2/2/w/464/format/webp)
+
+**OpenWrt默认不开启Wi-Fi所以需要用网线连接**
+
+# 刷OpenWrt固件
+
+
+
+
+
