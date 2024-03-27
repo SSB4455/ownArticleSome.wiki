@@ -119,6 +119,12 @@ scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml 你�
     sysupgrade -F -n openwrt-18.06.9-ramips-mt76x8-hc5661a-squashfs-sysupgrade.bin
 
 
+连上网之后可以用指令安装中文语言包
+
+    opkg update
+    opkg install luci-i18n-base-zh-cn
+
+
 # 安装魔法🪄插件
 
 
