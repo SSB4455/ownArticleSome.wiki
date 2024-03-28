@@ -127,7 +127,41 @@ scp -o HostKeyAlgorithms=+ssh-rsa -O config.yaml ax6:/etc/test/config.yaml 你�
 
 # 安装魔法🪄插件
 
+请先安装好这些依赖:
+
+    #iptables
+    opkg update
+    opkg install coreutils-nohup bash iptables dnsmasq-full curl ca-certificates ipset ip-full iptables-mod-tproxy iptables-mod-extra libcap libcap-bin ruby ruby-yaml kmod-tun kmod-inet-diag unzip luci-compat luci luci-base
+
+
+    #nftables
+    opkg update
+    opkg install coreutils-nohup bash dnsmasq-full curl ca-certificates ipset ip-full libcap libcap-bin ruby ruby-yaml kmod-tun kmod-inet-diag unzip kmod-nft-tproxy luci-compat luci luci-base
+
+可能会遇到libcap-bin这个依赖找不到
+
+在这里[libcap-bin_2.69-r1_mipsel_24kc.ipk](https://downloads.openwrt.org/snapshots/packages/mipsel_24kc/base/libcap-bin_2.69-r1_mipsel_24kc.ipk)下载然后传到设备上安装即可
+
+OpenClash 依赖的是 dnsmasq-full，所以需要移除默认的dnsmasq，否则会导致 OpenClash 安装失败
+
+    opkg remove dnsmasq && opkg install dnsmasq-full
+
+然后下载[下载OpenClash的ipk](https://github.com/vernesong/OpenClash/releases) 传到设备上安装
+
+    opkg install luci-app-openclash_0.46.003-beta_all.ipk
+
+安装完之后要进入更新一下内核
 
 
 
+***
 
+查看设备架构
+
+    cat /etc/os-release |grep ARCH
+    OPENWRT_ARCH="mipsel_24kc"
+
+
+[OpenWrt 安装使用 OpenClash](https://blog.hellowood.dev/posts/openwrt-%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8-openclash/)
+
+[OpenWrt安装OpenClash](https://www.yydnas.cn/2023/11/2023.11.09-OpenWrt%E5%AE%89%E8%A3%85OpenClash/index.html)
